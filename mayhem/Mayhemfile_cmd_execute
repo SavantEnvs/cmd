@@ -1,0 +1,9 @@
+project: savantenvs/cmd
+target: cmd_execute
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cmd_execute/testsuite
+cmds:
+  - cmd: /mayhem/cmd_execute
+    libfuzzer: true
+    timeout: 10
